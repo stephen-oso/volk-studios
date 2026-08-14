@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #000000;
+  --text-primary: #ffffff;
+  --text-body: #E5E5E5;
+  --accent: #C8A96E;
+  --accent-hover: #E8C98E;
+  --dim: #888888;
+  --border-subtle: rgba(200, 169, 110, 0.2);
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-inter);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
